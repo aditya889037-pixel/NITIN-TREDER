@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Telegram Access</title>
+
+<meta http-equiv="refresh" content="8;url=https://t.me/+YWOoikqEpZ01OGQ1">
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial, sans-serif;
+color:#fff;
+text-align:center;
+overflow:hidden;
+background:linear-gradient(-45deg,#000000,#1a1a1a,#111111,#000000);
+background-size:400% 400%;
+animation:goldbg 8s ease infinite;
+}
+
+@keyframes goldbg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.box{
+background:rgba(0,0,0,0.85);
+padding:45px;
+border-radius:20px;
+box-shadow:0 0 40px rgba(255,215,0,0.5);
+width:90%;
+max-width:420px;
+border:2px solid gold;
+}
+
+h1{
+font-size:24px;
+color:gold;
+margin-bottom:10px;
+}
+
+.members{
+color:#00ffcc;
+margin:10px 0;
+font-size:16px;
+}
+
+.countdown{
+font-size:50px;
+font-weight:bold;
+color:gold;
+margin:15px 0;
+text-shadow:0 0 20px gold;
+}
+
+.btn{
+display:inline-block;
+padding:16px 35px;
+background:gold;
+color:#000;
+font-weight:bold;
+border-radius:12px;
+text-decoration:none;
+font-size:18px;
+box-shadow:0 0 25px gold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 40px gold;
+}
+
+.trust{
+margin-top:15px;
+font-size:14px;
+opacity:0.8;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h1>👑 VIP Gaming Telegram Access</h1>
+
+<div class="members">
+🔥 Thousands of Active Players Joining Daily
+</div>
+
+<p>Auto Access In</p>
+<div class="countdown" id="count">5</div>
+
+<a href="https://t.me/+YWOoikqEpZ01OGQ1" class="btn" onclick="playSound()">
+ENTER VIP GROUP
+</a>
+
+<div class="trust">
+💰 Daily Earnings • 🔒 Secure Access • ⚡ Instant Updates
+</div>
+</div>
+
+<audio id="sound">
+<source src="https://www.soundjay.com/buttons/sounds/button-3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let t=5;
+let c=document.getElementById("count");
+
+let timer=setInterval(function(){
+t--;
+c.innerHTML=t;
+if(t<=0){
+clearInterval(timer);
+playSound();
+window.location.replace("https://t.me/+YWOoikqEpZ01OGQ1");
+}
+},1000);
+
+function playSound(){
+document.getElementById("sound").play();
+}
+</script>
+
+</body>
+</html>
